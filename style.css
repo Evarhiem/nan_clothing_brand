@@ -1,0 +1,68 @@
+/* الألوان المستخدمة:
+   أسود فاخر: #121212
+   فضي فاخر (لامع): #C0C0C0
+*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Playfair Display', serif;
+    background-color: #121212; /* خلفية سوداء داكنة */
+    color: #C0C0C0; /* لون النصوص الأساسي فضي فاتح */
+    direction: rtl; 
+    text-align: center; /* توسيط كل شيء */
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.coming-soon-container {
+    padding: 50px;
+    border: 1px solid #333; 
+    max-width: 600px;
+    width: 90%;
+}
+
+/* الشعار الجديد */
+.logo {
+    font-size: 5em;
+    font-weight: 700;
+    letter-spacing: 15px; /* تباعد كبير لإحساس الفخامة */
+    color: #FFFFFF; 
+    text-shadow: 0 0 15px #C0C0C0; /* إضاءة فضية قوية */
+    margin-bottom: 30px;
+}
+
+.message h1 {
+    font-size: 3em;
+    margin-bottom: 20px;
+    color: #C0C0C0;
+    letter-spacing: 5px;
+}
+
+.message p {
+    font-size: 1.2em;
+    margin-bottom: 40px;
+}
+
+/* تنسيق روابط التواصل الاجتماعي */
+.social-links {
+    margin-top: 30px;
+}
+
+.social-link {
+    color: #A9A9A9;
+    font-size: 1.5em;
+    margin: 0 15px;
+    transition: color 0.3s;
+}
+
+.social-link:hover {
+    color: #FFFFFF; /* يصبح أبيض عند المرور بالماوس */
+    text-shadow: 0 0 10px #C0C0C0;
+}
